@@ -19,3 +19,6 @@ Repository initialized. The application is being built in stages. Do not use wit
 - Excel export/import
 - Weekly and monthly Google Sheets backup
 - Responsive installable PWA
+
+## Authentication deployment update
+The Worker now includes the initial Owner bootstrap endpoint and employee session authentication. Cloudflare Workers Builds should deploy the latest commit from the `main` branch. Apply migrations in order before using authentication endpoints.
